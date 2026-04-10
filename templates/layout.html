@@ -1,0 +1,30 @@
+{{define "layout"}}
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>{{.}}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Мій Житомир</h1>
+        <nav>
+            <a href="/">Головна</a> |
+            <a href="/history">Історія</a> |
+            <a href="/places">Місця</a> |
+            <a href="/about">Про місто</a> |
+            <a href="/contacts">Контакти</a>
+        </nav>
+    </header>
+
+    <main>
+        {{template "content" .}}
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Лабораторна робота №7</p>
+    </footer>
+</body>
+</html>
+{{end}}
